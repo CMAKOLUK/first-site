@@ -1,0 +1,576 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+ body{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    background: #000;
+ }
+
+ a {
+    text-decoration: none;
+ }
+
+.wrapper {
+    background: linear-gradient(180deg,rgba(0, 0, 0, 1) 50%, rgba(74, 40, 0, 1) 100%);
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.container{
+    width: 1400px;
+    margin: 0 auto;
+}
+
+header{
+    padding: 50px 0;
+    color: #fff;
+}
+
+header .logo,
+footer .logo{
+    text-transform: uppercase;
+    font-size: 29px;
+    font-weight: 800;
+}
+
+header nav{
+    float: right;
+    width: 50%;
+}
+
+header nav ul{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    z-index: 2;
+    position: relative;
+}
+
+header nav ul li{
+    display: inline-block;
+}
+
+header nav ul li a{
+    color: #fff;
+}
+
+header nav ul li.active::after{
+    content:"";
+    display: block;
+    width: 40px;
+    height: 5px;
+    background: #dc7000;
+    border-radius: 10px;
+    position: relative;
+    top: 10px;
+    right: 15px;
+}
+
+header nav ul li:not(.active):not(.btn) a:hover{
+    border-bottom: 5px solid #dc7000;
+
+}
+
+header nav ul li.btn a, .email .block button{
+    background: #dc7000;
+    padding: 9px 17px;
+    border-radius: 5px;
+    transition: all 500ms ease;
+}
+
+header nav ul li.btn a:hover, .email .block button:hover{
+    background: #a02604;
+}
+
+.hero {
+    padding-bottom: 100px;
+    position: relative;
+    z-index: 1;
+}
+
+.hero--info{
+    width: 530px;
+    color:#fff;
+    padding-top: 70px;
+}
+
+.hero--info h2{
+    color: #dc7000;
+    font-size: 20px;
+    font-weight: 600;
+
+}
+
+.hero--info h1{
+    font-size: 50px;
+    font-weight: 600;
+    
+}
+
+.hero--info p{
+    line-height: 170%;
+    margin: 30px 0;
+    font-weight: 500;
+    
+}
+
+.hero--info .btn, .hero-about .info .btn {
+    background: #dc7000;
+    color: #fff;
+    padding: 15px 30px;
+    border-radius: 50px;
+    border: 0;
+    transition: all 500ms ease;
+    font-size: 17px;
+}
+
+.hero--info .btn:hover, .hero-about .info .btn:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.hero img{
+    position: absolute;
+    top: -150px;
+    right: 20px;
+    height: 700px;
+    width: 700px;
+
+}
+
+.trending h3{
+    font-weight: 600;
+    font-size: 31px;
+    color: #fff;
+}
+
+.trending .see-all, .projects .see-all {
+    color: #fff;
+    background: #25211d;
+    border-radius: 5px;
+    padding: 12px 23px;
+    float: right;
+    display: block;
+    transition: all 500ms ease;
+}
+
+.projects .see-all {
+    float:none;
+}
+
+.trending {
+    padding-top: 50px;
+}
+
+.trending .see-all:hover, .projects .see-all:hover {
+    transform: scale(1.1);
+}
+
+.trending .games {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 100px 0px;
+}
+
+.trending .games {
+    width: 1400px;
+    height: auto;
+    
+}
+
+.games .block span img {
+    width: 20px;
+    height: 20px;
+}
+
+.games span {
+    display:block;
+    text-align: center;
+    padding-top: 20px;
+    color:#fff;
+}
+
+.games span {
+    position: relative;
+    top: 10px;
+    margin-right: 7px;
+}
+
+.big-text {
+    padding: 50px 0;
+    text-align: center;
+    font-size: 35px;
+    font-weight: 600;
+    width: 800px;
+    color:#fff;
+}
+
+.banner {
+    padding: 80px 0;
+}
+
+.banner h3 {
+    font-size: 30px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 30px;
+}
+
+.banner p {
+    color: #fff;
+    margin-bottom: 30px;
+    width: 550px;
+}
+
+.banner img {
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.feature {
+    background: url('/img/Rectangle 5.png') no-repeat center center fixed;
+    background-size: cover;
+    padding: 80px 0;
+}
+
+.feature .info {
+    color: #fff;
+}
+
+.feature .container {
+    color:#fff;
+}
+
+ .feature h3, .feature p {
+    text-align: center;
+    max-width: 800px;
+    margin-bottom: 20px;
+    margin-left: auto;
+    margin-right: auto;
+ }
+
+ .feature h3 {
+    font-size: 30px;
+ }
+ 
+ .feature .info {
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+ }
+
+ .feature .info .block {
+    width: 20%;
+    margin: 20px 2%;
+    text-align: center;
+ }
+
+  .feature .info .block img {
+    margin-bottom: 15px;
+}
+
+.projects {
+    padding: 100px 0;
+}
+
+.projects p {
+    padding: 20px 0;
+}
+
+.projects .images {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.projects .see-all {
+    width: 60px;
+    text-align: center;
+    margin: auto auto;
+}
+
+.email {
+    padding-bottom: 120px;
+}
+
+.email h3  {
+    margin-top: 60px;
+    font-size: 30px;
+    text-align: left;
+    margin-left: 0%;
+}
+
+.email p {
+    text-align: left;
+    margin-left: 0%;
+}
+
+.email .block {
+    background: #1C140F;
+    margin-top: 80px;
+    border-radius: 10px;
+    padding: 40px 3%;
+    width: 94%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.email .block h4 {
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.email .block p {
+    width: 500px;
+}
+
+.email .block input {
+    background: #fff;
+    outline: none;
+    border: 0;
+    border-radius: 5px;
+    width: 380px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    padding: 20px 30px;
+    position: relative;
+    right: -100px;
+    padding-right: 120px;
+}
+
+.email .block input::placeholder {
+    color: #898989;
+}
+
+.email .block button {
+    cursor: pointer;
+    border: 0;
+    padding: 13px 17px;
+    color: #fff;
+    position: relative;
+    z-index: 2;
+}
+
+/* страница про нас */
+.hero-about {
+    position: relative;
+
+}
+
+.hero-about .info {
+    width: 500px;
+    padding: 250px 0;
+    color: #fff;
+}
+
+.hero-about .info h1 {
+    margin-bottom: 15px;
+    font-size: 30px;
+}
+
+.hero-about .info .btn {
+    margin-top: 30px;
+}
+
+.hero-about img {
+    position: absolute;
+    top: 0;
+    right: -250px;
+}
+
+.work {
+    padding: 80px 0;
+    color: #fff;
+}
+
+.work h2 {
+    font-size: 25px;
+    margin-bottom: 40px;
+}
+
+.work .blocks {
+    display: flex;
+    justify-content: space-between;
+}
+
+.work .blocks .block {
+    width: 25%;
+    padding: 50px 35px;
+    border-radius: 10px;
+    background: #1C140F;
+}
+
+.work .blocks .block h3 {
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+.work .blocks .block .badge {
+    border-radius: 7px;
+    padding: 10px 20px;
+}
+
+.work .blocks .block .badge.purple {
+    background: #6a1b9a;
+    color: #fff;
+}
+
+.work .blocks .block .badge.badge.green {
+    background: #2e7d32;
+    color: #fff;
+}
+
+.work .blocks .block .badge.brown {
+    background: #5d4037;
+    color: #fff;
+}
+
+.hero-contacts h1 {
+    text-align: center;
+    margin-top: 70px;
+    margin-bottom: 30px;
+    font-size: 33px;
+    color: #fff;
+}
+
+.hero-contacts p {
+    text-align: center;
+    color: #fff;
+}
+
+.hero-contacts img {
+    width: 70%;
+    margin: 80px 15%;
+}
+
+.feedback {
+    padding: 70px 0;
+    background: #1C140F;
+    color: #4F4F4F;
+}
+
+.feedback h2 {
+    font-weight: 500;
+    font-size: 30px;
+    text-align: center;
+    color:#fff;
+}
+
+.feedback p {
+    margin-top: 10px;
+    text-align: center;
+    color:#fff;
+}
+
+.feedback form {
+    margin: 80px auto;
+    width: 600px;
+}
+
+.feedback form .inline {
+    display: flex;
+    justify-content: space-between;
+}
+
+.feedback form .inline > div {  
+    width: 50%;
+}
+
+.feedback form input,
+.feedback form textarea {
+    background:#2b2525;
+    border-radius: 10px;
+    border: 0.6px solid #CECECE;
+    display: block;
+    width: 90%;
+    padding:15px 10px;
+    outline: none;
+    color:#fff;
+    margin-top: 7px;
+    margin-bottom: 20px;
+}
+
+.feedback form .one-line {
+    width: 96%;
+}
+
+.feedback form textarea {
+    resize: none;
+    height: 200px;
+}
+
+.feedback form button {
+    background: #dc7000;
+    border-radius: 5px;
+    border: 0;
+    float: right;
+    cursor: pointer;
+    color: #fff;
+    padding: 15px 35px;
+    transition: all 500ms ease;
+}
+
+.feedback form button:hover {
+    background: #b01414;
+}
+
+
+
+footer {
+    background: #000;
+    color: #fff;
+    padding: 50px 0;
+    text-align: center;
+}
+
+footer .blocks {
+    display: flex;
+    justify-content: space-between;
+}
+
+footer .blocks p {
+    width: 300px;
+    margin: 15px 0;
+}
+
+footer .blocks h4 {
+    font-weight: 500;
+    font-size: 17px;
+}
+
+footer .blocks ul {
+    list-style: none;
+
+}
+
+footer .blocks ul li {
+    margin-top: 7px;
+    opacity: 0.8;
+    
+}
+
+footer hr {
+    margin: 30px 0;
+    border: 0;
+    height: 0.6px;
+    background: #ccc;
+}
+
+
+
+
+
+
+
+
+
+
+
+
